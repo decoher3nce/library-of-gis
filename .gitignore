@@ -1,0 +1,66 @@
+# Local AI tooling
+.claude/
+.aider*
+.cursor/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.python-version
+.ipynb_checkpoints/
+
+# Notebooks — keep code, exclude outputs
+# (use nbstripout or jupytext if heavy use; for now just exclude checkpoints)
+
+# Data — never commit raw geospatial data, it's too big
+*.tif
+*.tiff
+*.geotiff
+*.jp2
+*.nc
+*.h5
+*.hdf
+*.hdf5
+*.zarr/
+*.las
+*.laz
+*.shp
+*.shx
+*.dbf
+*.gpkg
+*.parquet
+*.fgb
+data/
+cache/
+downloads/
+*.gpkg-shm
+*.gpkg-wal
+
+# Outputs
+out/
+output/
+results/
+*.png.local
+*.jpg.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets — none should ever be in this repo
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.toml
